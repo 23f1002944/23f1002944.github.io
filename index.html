@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<!--
+  You opened the source. Good sign.
+  One file, no JavaScript, set in whatever monospace your machine already has.
+  If something in your life or company should be working and isn't: mayank@trenzform.com
+-->
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mayank Singh Shishodia</title>
+<meta name="claude:search" content="A one-page personal portfolio for Mayank Singh Shishodia, laid out as a Unix manual page. Visitors read about his coaching, psychology, business, growth, AI and creative direction work, his projects and essays, and how to write to him. Plain monospaced text in black, white and green, with no images or motion. Also called a man page, text-only site or online CV.">
+<meta name="description" content="Mayank Singh Shishodia finds out why things that should work, don't. Coach, founder and creative director in Noida, India.">
+<link rel="canonical" href="https://mayanksinghshishodia.me/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Mayank Singh Shishodia">
+<meta property="og:description" content="mayank - find out why things that should work, don't">
+<meta property="og:url" content="https://mayanksinghshishodia.me/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2311703a'/%3E%3Cpath d='M7 24V10h4v2c2-3 6-3 7 0 2-3 7-3 7 2v10h-4V15c0-2-3-2-3 0v9h-4v-9c0-2-3-2-3 0v9z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+/* Black, white, and the green of old line-printer paper. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#111,#e6e6e1);--dim:light-dark(#565656,#a5a59f);--green:light-dark(#11703a,#63d08c);--bar:light-dark(#e4f3e6,#14271b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;overflow-x:clip;-webkit-text-size-adjust:100%}
+main{--in:7ch;width:min(84ch,100% - 32px);margin:auto;padding:26px 0 40px}
+.run{display:flex;justify-content:space-between;gap:1ch;color:var(--dim)}
+h1,h2,h3,p,dl,dd,ul,ol,pre,table{margin:0;padding:0;font-size:1em}
+/* The one thing on the page that gets to be big. */
+h1{font-size:clamp(25px,4.7vw,41px);line-height:1.22;letter-spacing:-.025em;margin-bottom:.55em;text-wrap:balance}
+h2{margin-top:2.5em;margin-bottom:.35em}
+section>:not(h2){margin-left:var(--in)}
+p+p,dd p+p{margin-top:.8em}
+dt{font-weight:700;color:var(--green)}
+dd{margin:0 0 1.35em var(--in)}
+dd:last-child{margin-bottom:0}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{background:var(--green);color:var(--bg);text-decoration-color:transparent}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+var{font-style:normal;text-decoration:underline;text-underline-offset:4px}
+pre{font:inherit}
+.syn span{white-space:nowrap}
+.loop{line-height:1.25;color:var(--green);padding:1.1em 0}
+.tall{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table{border-collapse:collapse;width:calc(100% - var(--in))}
+th,td{padding:.42em 1ch;text-align:left;vertical-align:top}
+th{width:6ch}
+tr:nth-child(odd){background:var(--bar)}
+ul{list-style:none}
+li+li{margin-top:.35em}
+.cmd{overflow-x:auto;margin-top:.8em;color:var(--green)}
+.gap{padding-top:1.35em}
+.end{margin-top:2.5em}
+.status{display:grid;grid-template-columns:4ch minmax(0,1fr)}
+.status dt,.status dd{margin:0}
+@media(max-width:640px){body{font-size:15px}main{--in:2ch}.wide{display:none}.tall{display:block}h2{margin-top:2.1em}}
+@media print{body{font-size:10pt}a{color:inherit}}
+</style>
+</head>
+<body>
+<main>
+
+<div class="run"><span>MAYANK(1)</span><span>User Commands</span><span>MAYANK(1)</span></div>
+
+<section>
+<h2>NAME</h2>
+<div><h1>mayank - find out why things that should work, don't</h1></div>
+<p><b>Mayank Singh Shishodia.</b> Coach, founder, creative director.<br>Noida, India. <a href="mailto:mayank@trenzform.com">mayank@trenzform.com</a></p>
+</section>
+
+<section>
+<h2>SYNOPSIS</h2>
+<p class="syn"><b>mayank</b> <span>[--coach]</span> <span>[--psychology]</span> <span>[--business]</span> <span>[--growth]</span> <span>[--ai]</span> <span>[--direct]</span> <var>problem</var></p>
+</section>
+
+<section>
+<h2>DESCRIPTION</h2>
+<p>People arrive with a problem and a diagnosis. "I have no discipline." "We need more reach." "We should add AI." I believe the problem and check the diagnosis.</p>
+<p>Checking looks the same whether it's a body, a business, an audience or a model:</p>
+<pre class="loop wide" aria-hidden="true">
+    +----------+     +----------+     +--------+
++-->| check in |---->| diagnose |---->| adjust |--+
+|   +----------+     +----------+     +--------+  |
+|                                                 |
++------------------- next week -------------------+
+</pre>
+<pre class="loop tall" aria-hidden="true">
+    +----------+
++-->| check in |
+|   +----------+
+|        |
+|   +----------+
+|   | diagnose |
+|   +----------+
+|        |
+|   +----------+
++---|  adjust  |
+    +----------+
+</pre>
+<p class="sr">A loop: check in, diagnose, adjust, then check in again next week.</p>
+<p>It's a dull loop. It works if you're honest about what comes back. I ran it on myself first and went from 42 kg to 70, and from 5 out of 100 in maths to 95. Since then I've run it on more than 1,000 people in over 20 countries. Over 90% of my clients renew.</p>
+<p>I study backwards too, from something I want to the subject that explains it. I hated chemistry at school, then read biochemistry because I wanted bigger biceps. I hated physics, then read biomechanics because I wanted to squat 120 kg and my knees disagreed.</p>
+</section>
+
+<section>
+<h2>OPTIONS</h2>
+<dl>
+<dt>--coach</dt>
+<dd><p>Strength and fat loss for vegetarians, one to one. Most people know what to eat. The plan has to survive a job, a joint family and wedding season, so I build it around those first.</p>
+<p>The bathroom scale told one client he'd failed for a year. His waist had lost more than 20 cm. <a href="https://vegathlete.substack.com/p/the-scale-said-that-vijay-failed">Read the case</a></p></dd>
+
+<dt>--psychology</dt>
+<dd><p>I've written up more than 400 client cases, most of them about a capable adult who can't do what a teenager does without thinking. The plan is rarely the cause. I look at the kitchen, the office, the family and the sleep.</p>
+<p>A common bug is the step function: one samosa at 4 pm and the whole day returns 0. I teach people to run on a curve, where one samosa costs one samosa.</p></dd>
+
+<dt>--business</dt>
+<dd><p>Positioning, offers, pricing, sales. I say the price once and stop talking. If it moves under pressure, every client after that knows it moves.</p>
+<p>When I want to charge more, I get narrower and show more proof. I leave the logo alone.</p></dd>
+
+<dt>--growth</dt>
+<dd><p>When reach dies, I check the first line before anything else. Then I ask what people are really buying. I took HYROX apart to find out, and the workout was the least of it. They're buying a leaderboard, a photo and a room full of people like them.</p></dd>
+
+<dt>--ai</dt>
+<dd><p>AI plus a broken system is a broken system on steroids, so I fix the process first. Then I automate the part nobody should be doing by hand.</p>
+<p>Trenzform once needed an exercise library in two hours. I gave Claude the 900+ programmes I'd written for clients over five years and got back a sheet we could load.</p>
+<p>My rules: ask for the plan before the finished thing, because a plan is cheap to check. Keep one job per chat, because models drop instructions as a conversation fills up. Someone who knows the field signs off.</p></dd>
+
+<dt>--direct</dt>
+<dd><p>Creative direction. I came up as the editor: daily videos for Gamerfleet while the channel went from 25k to 500k+ subscribers, then reels for Playground, whose page went from 4k to 100k followers in 30 days.</p>
+<p>Now I'm learning to cut through agents. The model writes a cut list, a script does the cutting, and I argue with the list. Deciding what the viewer should feel, and what to throw away, stays with me. I generate only what I can't film.</p></dd>
+</dl>
+</section>
+
+<section>
+<h2>EXIT STATUS</h2>
+<dl class="status">
+<dt>0</dt><dd>It works, and you know why.</dd>
+<dt>1</dt><dd>You needed a doctor. I told you.</dd>
+<dt>2</dt><dd>I couldn't help. You got your money back.</dd>
+</dl>
+</section>
+
+<section>
+<h2>FILES</h2>
+<dl>
+<dt>~/trenzform</dt>
+<dd>Software for fitness coaches. There are three of us: two engineers build it, I do coaching, product and marketing. <a href="https://trenzform.com">trenzform.com</a></dd>
+<dt>~/mayanktrains</dt>
+<dd>My coaching practice. Vegetarian only. <a href="https://mayanktrains.com">mayanktrains.com</a></dd>
+<dt>~/367-days</dt>
+<dd>I logged my sleep, training, study hours and stress for 367 days, then tested the theory I was surest of. It shrank once I controlled for everything else. Sleep was the real bottleneck.</dd>
+<dt>~/case-files</dt>
+<dd>A book in progress, made of real coaching cases and how to handle each one.</dd>
+<dt>~/iitm</dt>
+<dd>BS in data science, IIT Madras, still running. So far it has produced a trek management app and a comment classifier with an F1 of 0.80. <a href="https://github.com/23f1002944">github.com/23f1002944</a></dd>
+</dl>
+</section>
+
+<section>
+<h2>NOTES</h2>
+<p>Ideas I borrowed from machine learning, git and video games because they explain people.</p>
+<dl class="gap">
+<dt>Overfitting</dt>
+<dd>Advice from elders fits one life in one decade very well. Inside that range, take it. Outside it, you're extrapolating.</dd>
+<dt>Backpropagation</dt>
+<dd>I once wrote my autobiography to debug myself. Start from the mistake you keep making, walk back to where you learnt it, adjust, run again.</dd>
+<dt>Breadth-first search</dt>
+<dd>AI made going wide cheap. I look one level into everything, then go deep on the branch that matters.</dd>
+<dt>Third-person camera</dt>
+<dd>In PUBG it shows you what's round the corner before you walk into it. I try to use it on my own decisions.</dd>
+<dt>Detached HEAD</dt>
+<dd>Git warns you when you're not on any branch. I've found it useful. Editor, coach, student and founder were branches. None of them was the repo.</dd>
+</dl>
+</section>
+
+<section>
+<h2>HISTORY</h2>
+<table>
+<tr><th scope="row">2019</th><td>JEE Main. My rank was longer than a phone number.</td></tr>
+<tr><th scope="row">2020</th><td>Left college after one semester. Sold game montages in Facebook groups.</td></tr>
+<tr><th scope="row">2021</th><td>Spent a year on my own physique. Top 50 of 40,000 in FITTR's transformation challenge. People started asking me to coach them.</td></tr>
+<tr><th scope="row">2022</th><td>Cut reels at Rusk Media.</td></tr>
+<tr><th scope="row">2023</th><td>Became a student again: data science, IIT Madras.</td></tr>
+<tr><th scope="row">2024</th><td>Coached full time at FITTR. Started writing every case down.</td></tr>
+<tr><th scope="row">2025</th><td>Went quiet for 367 days to relearn maths, machine learning and psychology from the beginning.</td></tr>
+<tr><th scope="row">2026</th><td>Came back. Co-founded an AI agents company, closed it, co-founded Trenzform.</td></tr>
+</table>
+</section>
+
+<section>
+<h2>ENVIRONMENT</h2>
+<pre>
+HOME=/in/noida
+LANGUAGE=en_IN:hi_IN
+EDITOR=premiere-pro
+SHELL=claude
+DIET=vegetarian
+</pre>
+</section>
+
+<section>
+<h2>BUGS</h2>
+<ul>
+<li>Not a doctor or a dietitian. Medical questions get sent to one.</li>
+<li>Vegetarian plans only. Reported often. Won't fix.</li>
+<li>Performance drops sharply without sleep. Reproduced over 367 days.</li>
+<li>Slow runner. Racing HYROX Noida on 16 January 2027 anyway.</li>
+</ul>
+</section>
+
+<section>
+<h2>SEE ALSO</h2>
+<ul>
+<li><a href="https://vegathlete.substack.com/p/ai-garbage-garbage-on-steroids">AI + Broken System = Broken System on Steroids</a></li>
+<li><a href="https://vegathlete.substack.com/p/what-hyrox-is-actually-selling">what hyrox is actually selling?</a></li>
+<li><a href="https://vegathlete.substack.com/p/glp-1-wont-fix-the-system-that-made">GLP-1 won't fix the system that made you fat</a></li>
+</ul>
+<p class="gap"><a href="https://www.linkedin.com/in/mayanktrains">linkedin</a>, <a href="https://x.com/mayanktrains">x</a>, <a href="https://www.instagram.com/mayanktrains/">instagram</a>, <a href="https://vegathlete.substack.com">substack</a></p>
+</section>
+
+<section>
+<h2>AUTHOR</h2>
+<p>Write to <a href="mailto:mayank@trenzform.com">mayank@trenzform.com</a> and tell me what should be working and isn't.</p>
+<p>This page is one HTML file with no JavaScript, cookies or trackers. It is also a real manual page:</p>
+<pre class="cmd">curl -sO https://mayanksinghshishodia.me/mayank.1
+man ./mayank.1</pre>
+</section>
+
+<div class="run end"><span>Noida</span><span>December 2026</span><span>MAYANK(1)</span></div>
+
+</main>
+</body>
+</html>
