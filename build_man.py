@@ -9,14 +9,14 @@ def inline(n):
         if isinstance(c,NavigableString): out+=esc(re.sub(r'\s+',' ',str(c)))
         elif c.name=='br': out+='\n.br\n'
         elif c.name=='b': out+='\\fB'+inline(c)+'\\fR'
-        elif c.name=='var': out+='\\fI'+inline(c)+'\\fR'
+        elif c.name in ('var','em'): out+='\\fI'+inline(c)+'\\fR'
         elif c.name=='a':
             h=c['href'].replace('mailto:',''); w=c.get_text()
             out+=inline(c) if '.' in w and w in h else inline(c)+' <'+esc(h)+'>'
         else: out+=inline(c)
     return out
 def para(x): return '\n'.join(('\\&'+l if l[:1] in "'" or (l[:1]=='.' and l!='.br') else l) for l in (y.strip() for y in x.strip().split('\n')))
-o=['.\\" Generated from index.html','.TH MAYANK 1 "2026-12-24" "Noida" "User Commands"']
+o=['.\\" Generated from index.html','.TH MAYANK 1 "2026-12-25" "NCR" "User Commands"']
 for sec in s.main.find_all('section'):
     name=sec.h2.get_text(); o.append('.SH "'+name+'"'); first=True
     for e in sec.find_all(recursive=False):
